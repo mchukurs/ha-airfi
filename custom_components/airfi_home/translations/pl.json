@@ -233,6 +233,9 @@
       "relative_humidity": {
         "name": "Wilgotność względna"
       },
+      "fan_speed": {
+        "name": "Prędkość wentylatora"
+      },
       "supply_air_temperature": {
         "name": "Powietrze nawiewane"
       }
