@@ -233,6 +233,9 @@
       "relative_humidity": {
         "name": "Relative humidity"
       },
+      "fan_speed": {
+        "name": "Fan speed"
+      },
       "supply_air_temperature": {
         "name": "Supply air"
       }
