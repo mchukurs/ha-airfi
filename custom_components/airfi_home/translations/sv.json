@@ -233,6 +233,9 @@
       "relative_humidity": {
         "name": "Relativ fuktighet"
       },
+      "fan_speed": {
+        "name": "Fläkthastighet"
+      },
       "supply_air_temperature": {
         "name": "Tilluft"
       }
