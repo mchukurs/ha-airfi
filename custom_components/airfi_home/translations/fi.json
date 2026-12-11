@@ -233,6 +233,9 @@
       "relative_humidity": {
         "name": "Suhteellinen kosteus"
       },
+      "fan_speed": {
+        "name": "Puhaltimen nopeus"
+      },
       "supply_air_temperature": {
         "name": "Tuloilma"
       }
