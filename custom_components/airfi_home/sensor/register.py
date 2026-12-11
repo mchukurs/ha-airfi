@@ -43,6 +43,15 @@ ENTITY_DESCRIPTIONS: tuple[AirfiSensorEntityDescription, ...] = (
         state_class=SensorStateClass.MEASUREMENT,
         suggested_display_precision=0,
     ),
+    AirfiSensorEntityDescription(
+        key="fan_speed",
+        translation_key="fan_speed",
+        register_type=RegisterType.HOLDING,
+        address=1,
+        value_fn=int,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=0,
+    ),    
 )
 
 
